@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react": "^19.2.0-canary-84af9085-20250917",
+    "react-dom": "^19.2.0-canary-84af9085-20250917"
+  }
+}
